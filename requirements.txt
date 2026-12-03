@@ -1,0 +1,13 @@
+# Runtime dependencies; Python 3.14 Windows x64 release build.
+PySide6-Essentials==6.12.1
+pypdf==7.2.0
+tomlkit==0.15.3
+mcp==1.30.0
+anyio==4.14.2
+certifi==2026.10.18
+cryptography==50.0.0
+pydantic-settings==2.14.2
+pyproj==3.7.2
+shapely==2.1.2
+# Legacy browser interface, not included in the native installer.
+Flask==3.1.3

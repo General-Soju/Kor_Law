@@ -1,0 +1,24 @@
+# UTF-8
+# PyInstaller 버전 리소스 (exe 속성 → 자세히)
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(2, 2, 4, 0),
+    prodvers=(2, 2, 4, 0),
+    mask=0x3f, flags=0x0, OS=0x40004, fileType=0x1, subtype=0x0, date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('041204b0', [
+        StringStruct('CompanyName', 'JungGeun Park (소주장군)'),
+        StringStruct('FileDescription', 'BimOn-Law — 건축·도시 법규 지식베이스 (Windows 관리 콘솔 + MCP)'),
+        StringStruct('FileVersion', '2.2.4'),
+        StringStruct('InternalName', 'BimOn-Law'),
+        StringStruct('LegalCopyright', '© 2026 JungGeun Park (소주장군). https://github.com/General-Soju/Kor_Law'),
+        StringStruct('OriginalFilename', 'BimOn-Law.exe'),
+        StringStruct('ProductName', 'BimOn-Law'),
+        StringStruct('ProductVersion', '2.2.4'),
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [0x0412, 1200])])
+  ]
+)

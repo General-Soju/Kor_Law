@@ -1,0 +1,71 @@
+# === 생성 데이터 (파이프라인으로 언제든 재생성 가능, 용량 큼) ===
+/data/
+
+# === 임시/분석 스크래치 ===
+/scratch/
+
+# === 조사·디버깅 산출물 (주요 소스 아님) ===
+src/test_api.py
+src/investigate_xml.py
+src/names.txt
+src/sample_detail.xml
+src/investigate_result.txt
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv-release/
+venv/
+env/
+.env
+
+# === OS / IDE ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# === 로컬 전용 (미리보기 설정 — 머신 종속 경로) ===
+.claude/launch.json
+
+# === 빌드 산출물 (PyInstaller / Inno Setup) ===
+build/
+dist/
+packaging/Output/
+
+# === 사용자별 로컬 설정 (법제처 OC 키 — 소스/배포물에 포함 금지) ===
+config.json
+
+# Studio local bindings and generated receipts
+.agents/BimOnStudio/
+BimOn-results/
+.pytest_cache/
+
+# Local development history and internal collaboration records
+/AI_HANDOFF.md
+/project_summary.md
+/gemini-code-*.md
+/docs/RELEASE_*.md
+/docs/SETTINGS_*.md
+/docs/TYPOGRAPHY_*.md
+/docs/UI_*.md
+/docs/UX_*.md
+/examples/
+
+# Retired browser interface (kept locally, not part of the native release)
+/dashboard.html
+/update_dashboard.bat
+/src/app.py
+/src/build_dashboard.py
+/target_laws.json
+
+# Local credentials, logs, and certificate material
+.env.*
+*.log
+*.pfx
+*.p12
+*.key
+auth.json
+credentials.json
